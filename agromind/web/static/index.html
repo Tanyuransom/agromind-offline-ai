@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroMind Local AI — 100% Offline E-Agriculture AI &amp; Search API</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="badge">CSC 4121 · 100% OFFLINE</div>
+      <div>
+        <h1>AgroMind Local AI &mdash; E-Agriculture Advisory &amp; Search API</h1>
+        <p>A* / UCS / BFS / Greedy Search &middot; Forward-Chaining Expert System &middot; Interpretable Decision Tree + KNN &middot; Local SQLite API</p>
+      </div>
+    </div>
+    <div class="top-pills">
+      <span class="pill" id="pill-hubs">14 Cameroon Hubs</span>
+      <span class="pill" id="pill-rules">14 Expert Rules</span>
+      <span class="pill" id="pill-ml">Decision Tree + KNN Ready</span>
+      <a class="pill link" href="/openapi.json" target="_blank">OpenAPI 3.1 JSON</a>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab-btn active" data-tab="t-route">1. Farm-to-Market Search (BFS / UCS / Greedy / A*)</button>
+    <button class="tab-btn" data-tab="t-plan">2. State-Space A* Crop Recovery Planner</button>
+    <button class="tab-btn" data-tab="t-expert">3. Pest &amp; Disease Expert System</button>
+    <button class="tab-btn" data-tab="t-ml">4. Interpretable Crop Recommender (ML)</button>
+    <button class="tab-btn" data-tab="t-history">5. Offline SQLite API Log</button>
+  </nav>
+
+  <main class="container">
+    <!-- TAB 1: SEARCH ALGORITHMS -->
+    <section id="t-route" class="panel active">
+      <div class="card">
+        <h2>Cameroon Farm-to-Market Route Optimization &mdash; Algorithm Benchmark</h2>
+        <p class="muted">Compare <strong>BFS</strong>, <strong>Uniform-Cost Search (UCS)</strong>, <strong>Greedy Best-First</strong>, and <strong>A* Search</strong> using an admissible Haversine straight-line heuristic <code>h(n)</code> and rainy-season unpaved-road spoilage weights.</p>
+        <div class="form-row">
+          <label>Origin Farm Hub <select id="route-start"></select></label>
+          <label>Destination Market <select id="route-goal"></select></label>
+          <label>Season
+            <select id="route-season">
+              <option value="rainy" selected>Rainy Season (Muddy Road Penalty)</option>
+              <option value="dry">Dry Season (Raw Distance km)</option>
+            </select>
+          </label>
+          <button id="btn-run-route" class="btn-primary">Compare BFS vs UCS vs Greedy vs A*</button>
+        </div>
+        <div id="route-summary" class="banner mt-12"></div>
+        <div class="table-wrap mt-12">
+          <table class="data-table">
+            <thead>
+              <tr><th>Algorithm</th><th>Optimal?</th><th>Effective Cost</th><th>Raw km</th><th>Hops</th><th>Nodes Expanded</th><th>Optimal Path</th></tr>
+            </thead>
+            <tbody id="route-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: STATE-SPACE A* CROP RECOVERY PLANNER -->
+    <section id="t-plan" class="panel">
+      <div class="card">
+        <h2>State-Space A* Search &mdash; Budget-Constrained Crop Recovery Planner</h2>
+        <p class="muted">Select the current problems in the farmer's field. <strong>State-Space A*</strong> searches action combinations to reach a healthy high-yield field at minimum FCFA cost.</p>
+        <div class="check-grid">
+          <label><input type="checkbox" id="p-pests" checked /> Pest Infestation (e.g., Fall Armyworm)</label>
+          <label><input type="checkbox" id="p-fungus" checked /> Fungal Blight / Black Pod</label>
+          <label><input type="checkbox" id="p-dry" /> Severe Moisture / Drought Stress</label>
+          <label><input type="checkbox" id="p-nutr" checked /> Low Soil Nutrients (N/P/K)</label>
+          <label><input type="checkbox" id="p-weeds" checked /> Heavy Weed Competition</label>
+        </div>
+        <div class="form-row mt-12">
+          <label>Farmer Budget (FCFA) <input type="number" id="p-budget" value="15000" step="500" /></label>
+          <label><input type="checkbox" id="p-organic" /> Organic Treatments Only</label>
+          <button id="btn-run-plan" class="btn-primary">Run State-Space A* Planner</button>
+        </div>
+        <div id="plan-output" class="mt-12"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: FORWARD-CHAINING EXPERT SYSTEM -->
+    <section id="t-expert" class="panel">
+      <div class="card">
+        <h2>White-Box Forward-Chaining Pest &amp; Disease Expert System</h2>
+        <p class="muted">Select a Cameroonian crop and observed field symptoms to inspect fired <code>IF-THEN</code> rules, certainty factors, remedies, and the exact reasoning trace.</p>
+        <div class="form-row">
+          <label>Crop <select id="exp-crop"></select></label>
+          <button id="btn-sample-faw" class="btn-ghost">Preset: Maize Fall Armyworm</button>
+          <button id="btn-sample-cocoa" class="btn-ghost">Preset: Cocoa Black Pod</button>
+          <button id="btn-run-expert" class="btn-primary">Run Forward-Chaining Diagnosis</button>
+        </div>
+        <div id="symptom-checkboxes" class="symptom-grid mt-12"></div>
+        <div id="expert-output" class="mt-12"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: INTERPRETABLE ML CROP RECOMMENDER -->
+    <section id="t-ml" class="panel">
+      <div class="card">
+        <h2>Interpretable Offline ML Crop Recommender (Decision Tree + KNN)</h2>
+        <p class="muted">Trained 100% offline on 300 Cameroon agro-climate profiles (10 crops). Every recommendation exposes the exact <strong>Decision Tree split path</strong> plus a <strong>KNN cross-check</strong>.</p>
+        <div class="form-grid">
+          <label>Nitrogen N (kg/ha) <input type="number" id="ml-n" value="95" /></label>
+          <label>Phosphorus P (kg/ha) <input type="number" id="ml-p" value="70" /></label>
+          <label>Potassium K (kg/ha) <input type="number" id="ml-k" value="95" /></label>
+          <label>Soil pH <input type="number" id="ml-ph" value="5.6" step="0.1" /></label>
+          <label>Temperature (&deg;C) <input type="number" id="ml-temp" value="18.0" step="0.5" /></label>
+          <label>Annual Rainfall (mm) <input type="number" id="ml-rain" value="1450" step="50" /></label>
+          <label>Humidity (%) <input type="number" id="ml-hum" value="78" /></label>
+        </div>
+        <div class="form-row mt-12">
+          <button id="btn-run-ml" class="btn-primary">Recommend Crop &amp; Show Decision Tree Path</button>
+          <button id="btn-preset-cocoa" class="btn-ghost">Preset: Southwest Forest (Cocoa)</button>
+          <button id="btn-preset-sahel" class="btn-ghost">Preset: Far North Sahel (Sorghum)</button>
+        </div>
+        <div id="ml-output" class="mt-12"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: OFFLINE SQLITE LOG -->
+    <section id="t-history" class="panel">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <h2>Offline Local SQLite Advisory Log (<code>data/agromind_history.db</code>)</h2>
+          <button id="btn-refresh-hist" class="btn-primary">Refresh History</button>
+        </div>
+        <div class="table-wrap mt-12">
+          <table class="data-table">
+            <thead><tr><th>ID</th><th>Timestamp (UTC)</th><th>Local API Endpoint</th><th>Advisory Summary</th></tr></thead>
+            <tbody id="hist-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

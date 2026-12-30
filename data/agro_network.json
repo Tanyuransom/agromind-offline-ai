@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "name": "Cameroon Agricultural Farm-to-Market & Extension Network",
+    "unit": "km",
+    "heuristic": "Haversine great-circle straight-line distance h(n) <= true road cost (admissible & consistent)"
+  },
+  "nodes": {
+    "Nkambe":     {"lat": 6.633, "lon": 10.673, "region": "Northwest", "role": "Highland Farm Hub (Maize, Potato, Beans)"},
+    "Ndu":        {"lat": 6.400, "lon": 10.760, "region": "Northwest", "role": "Tea & Highland Produce Hub"},
+    "Bamenda":    {"lat": 5.963, "lon": 10.159, "region": "Northwest", "role": "Regional Wholesale Market"},
+    "Bafoussam":  {"lat": 5.477, "lon": 10.418, "region": "West",      "role": "Western Highlands Agro-Hub (Tomato, Potato, Maize)"},
+    "Foumban":    {"lat": 5.729, "lon": 10.900, "region": "West",      "role": "Coffee & Maize Farming Hub"},
+    "Kumba":      {"lat": 4.636, "lon": 9.447,  "region": "Southwest", "role": "Major Cocoa & Oil Palm Hub"},
+    "Buea":       {"lat": 4.155, "lon": 9.241,  "region": "Southwest", "role": "Volcanic Soil Plantain & Palm Hub"},
+    "Douala":     {"lat": 4.051, "lon": 9.768,  "region": "Littoral",  "role": "Port & National Distribution Market"},
+    "Yaounde":    {"lat": 3.848, "lon": 11.502, "region": "Centre",    "role": "Capital Consumer Market & Research Hub"},
+    "Ebolowa":    {"lat": 2.900, "lon": 11.150, "region": "South",     "role": "Forest Cocoa & Cassava Hub"},
+    "Bertoua":    {"lat": 4.577, "lon": 13.685, "region": "East",      "role": "Eastern Cassava, Plantain & Cocoa Hub"},
+    "Ngaoundere": {"lat": 7.327, "lon": 13.584, "region": "Adamawa",   "role": "Plateau Maize, Cattle & Rail-Head Hub"},
+    "Garoua":     {"lat": 9.301, "lon": 13.398, "region": "North",     "role": "Savannah Cotton, Groundnut & Millet Hub"},
+    "Maroua":     {"lat": 10.591,"lon": 14.316, "region": "Far North", "role": "Sahel Sorghum, Onion & Groundnut Hub"}
+  },
+  "edges": [
+    {"from": "Nkambe",    "to": "Ndu",        "distance_km": 36,  "road_type": "laterite", "rainy_penalty": 1.35},
+    {"from": "Nkambe",    "to": "Bamenda",    "distance_km": 135, "road_type": "muddy_seasonal", "rainy_penalty": 1.55},
+    {"from": "Ndu",       "to": "Bamenda",    "distance_km": 105, "road_type": "laterite", "rainy_penalty": 1.30},
+    {"from": "Ndu",       "to": "Foumban",    "distance_km": 115, "road_type": "muddy_seasonal", "rainy_penalty": 1.50},
+    {"from": "Bamenda",   "to": "Bafoussam",  "distance_km": 82,  "road_type": "paved",    "rainy_penalty": 1.05},
+    {"from": "Bamenda",   "to": "Kumba",      "distance_km": 215, "road_type": "muddy_seasonal", "rainy_penalty": 1.60},
+    {"from": "Bafoussam", "to": "Foumban",    "distance_km": 70,  "road_type": "paved",    "rainy_penalty": 1.05},
+    {"from": "Bafoussam", "to": "Douala",     "distance_km": 265, "road_type": "paved",    "rainy_penalty": 1.08},
+    {"from": "Bafoussam", "to": "Yaounde",    "distance_km": 295, "road_type": "paved",    "rainy_penalty": 1.08},
+    {"from": "Foumban",   "to": "Ngaoundere", "distance_km": 430, "road_type": "laterite", "rainy_penalty": 1.35},
+    {"from": "Kumba",     "to": "Buea",       "distance_km": 85,  "road_type": "paved",    "rainy_penalty": 1.10},
+    {"from": "Kumba",     "to": "Douala",     "distance_km": 130, "road_type": "laterite", "rainy_penalty": 1.25},
+    {"from": "Buea",      "to": "Douala",     "distance_km": 72,  "road_type": "paved",    "rainy_penalty": 1.05},
+    {"from": "Douala",    "to": "Yaounde",    "distance_km": 245, "road_type": "paved",    "rainy_penalty": 1.05},
+    {"from": "Yaounde",   "to": "Ebolowa",    "distance_km": 168, "road_type": "paved",    "rainy_penalty": 1.05},
+    {"from": "Yaounde",   "to": "Bertoua",    "distance_km": 340, "road_type": "paved",    "rainy_penalty": 1.10},
+    {"from": "Yaounde",   "to": "Ngaoundere", "distance_km": 620, "road_type": "paved",    "rainy_penalty": 1.10},
+    {"from": "Ebolowa",   "to": "Bertoua",    "distance_km": 395, "road_type": "laterite", "rainy_penalty": 1.40},
+    {"from": "Bertoua",   "to": "Ngaoundere", "distance_km": 495, "road_type": "paved",    "rainy_penalty": 1.12},
+    {"from": "Ngaoundere","to": "Garoua",     "distance_km": 275, "road_type": "paved",    "rainy_penalty": 1.08},
+    {"from": "Garoua",    "to": "Maroua",     "distance_km": 208, "road_type": "paved",    "rainy_penalty": 1.10}
+  ]
+}

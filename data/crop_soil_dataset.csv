@@ -1,0 +1,301 @@
+N,P,K,ph,temperature_c,rainfall_mm,humidity_pct,zone,crop
+65.4,46.1,125.6,6.38,24.9,2185.9,81.5,Humid Forest & Littoral,Plantain
+62.9,30.2,68.4,6.2,17.7,2141.5,78.9,Highlands (NW/West),Arabica Coffee
+90.9,36.2,104.8,6.25,28.4,1799.1,80.7,Humid Forest & Littoral,Plantain
+21.9,61.1,32.5,6.73,23.7,1336.0,58.6,Western Highlands (NW/West),Beans
+40.7,58.5,47.1,6.43,22.2,1082.9,64.2,Western Highlands (NW/West),Beans
+39.7,30.9,55.7,5.7,27.4,1734.3,69.5,Forest & Transition Zones,Cassava
+43.9,36.1,34.5,6.43,35.2,698.3,43.9,Sudano-Sahelian (Far North),Sorghum
+28.5,37.6,44.6,6.58,33.6,912.1,48.4,North & Adamawa Savannah,Groundnut
+49.9,27.3,61.9,5.84,27.3,1307.4,72.0,Forest & Transition Zones,Cassava
+119.1,70.7,86.3,5.12,15.4,1259.2,72.9,Highlands (NW/West >1400m),Irish Potato
+94.9,33.5,90.9,6.2,29.8,2283.9,90.6,Humid Forest & Littoral,Plantain
+92.1,55.7,45.5,6.81,23.6,1322.7,60.8,Western Highlands / Savannah,Maize
+90.0,39.5,52.8,6.82,21.4,1283.4,71.0,Western Highlands / Savannah,Maize
+25.6,27.2,65.0,5.29,28.6,1725.0,78.4,Forest & Transition Zones,Cassava
+101.7,67.4,82.5,5.43,19.3,1537.8,82.2,Highlands (NW/West >1400m),Irish Potato
+70.8,40.6,110.5,6.53,25.0,1786.9,89.9,Humid Forest & Littoral,Plantain
+84.0,53.2,89.6,6.17,24.1,1015.8,70.3,West / NW / Peri-Urban,Tomato
+76.6,37.1,80.3,5.76,21.0,1519.9,72.6,Highlands (NW/West),Arabica Coffee
+36.5,37.3,21.1,6.61,29.9,726.3,47.6,Sudano-Sahelian (Far North),Sorghum
+73.8,30.8,83.7,5.68,20.8,1979.5,76.2,Highlands (NW/West),Arabica Coffee
+74.5,36.5,92.8,5.57,28.5,2278.7,87.9,Humid Forest & Littoral,Plantain
+44.1,31.0,50.6,5.68,25.9,1162.0,72.6,Forest & Transition Zones,Cassava
+56.0,26.3,78.4,5.57,18.3,1897.1,80.5,Highlands (NW/West),Arabica Coffee
+19.9,41.2,29.5,6.77,27.7,680.1,46.6,North & Adamawa Savannah,Groundnut
+82.1,59.5,97.5,5.36,21.0,1182.9,82.2,Highlands (NW/West >1400m),Irish Potato
+26.9,24.9,51.3,5.38,25.4,1436.1,82.5,Forest & Transition Zones,Cassava
+74.6,34.4,71.1,6.05,18.6,2117.7,82.2,Highlands (NW/West),Arabica Coffee
+90.9,80.0,114.2,5.29,17.9,1368.5,84.7,Highlands (NW/West >1400m),Irish Potato
+51.4,29.9,43.3,4.81,30.6,1168.5,79.5,Forest & Transition Zones,Cassava
+54.3,27.2,58.0,6.07,24.9,2206.2,85.2,Humid Forest (SW/South/Centre),Cocoa
+82.1,83.2,94.1,5.99,16.8,1151.9,80.1,Highlands (NW/West >1400m),Irish Potato
+83.2,42.9,80.4,5.45,19.8,1885.6,73.8,Highlands (NW/West),Arabica Coffee
+73.4,26.7,64.3,6.2,20.3,1868.0,82.8,Highlands (NW/West),Arabica Coffee
+21.5,43.2,35.5,5.98,26.6,960.5,49.5,North & Adamawa Savannah,Groundnut
+92.0,36.3,55.0,6.77,26.8,1455.8,75.3,Western Highlands / Savannah,Maize
+42.5,23.0,27.5,7.01,31.7,739.7,37.2,Sudano-Sahelian (Far North),Sorghum
+76.7,47.1,35.3,6.16,19.5,1127.4,77.7,Western Highlands / Savannah,Maize
+57.2,26.2,68.2,5.68,17.2,1924.7,76.4,Highlands (NW/West),Arabica Coffee
+108.8,79.2,88.6,6.41,23.1,714.4,72.7,West / NW / Peri-Urban,Tomato
+37.4,28.7,40.8,5.77,27.5,1295.2,78.5,Forest & Transition Zones,Cassava
+47.2,23.0,26.6,6.63,28.2,482.2,44.0,Sudano-Sahelian (Far North),Sorghum
+18.5,48.4,44.9,6.08,29.5,971.5,63.2,North & Adamawa Savannah,Groundnut
+86.0,40.5,54.9,6.31,19.7,928.3,62.0,Western Highlands / Savannah,Maize
+91.9,43.4,111.3,6.57,29.6,1819.2,79.7,Humid Forest & Littoral,Plantain
+25.0,30.9,27.7,6.0,29.3,755.6,55.3,North & Adamawa Savannah,Groundnut
+44.7,23.4,35.9,6.07,34.2,595.3,52.0,Sudano-Sahelian (Far North),Sorghum
+80.9,55.9,81.1,6.56,23.2,797.4,69.7,West / NW / Peri-Urban,Tomato
+105.4,69.8,78.6,5.42,16.3,1569.1,83.7,Highlands (NW/West >1400m),Irish Potato
+58.0,31.6,28.4,6.04,30.3,551.9,50.0,Sudano-Sahelian (Far North),Sorghum
+21.7,46.6,35.6,6.45,27.7,917.1,50.1,North & Adamawa Savannah,Groundnut
+95.6,37.8,40.9,6.24,26.6,1425.5,64.7,Western Highlands / Savannah,Maize
+93.2,75.8,86.5,6.13,19.7,1485.1,77.3,Highlands (NW/West >1400m),Irish Potato
+20.7,63.3,51.0,6.58,23.3,925.7,62.9,Western Highlands (NW/West),Beans
+28.3,54.6,33.5,6.22,24.7,1234.2,64.7,Western Highlands (NW/West),Beans
+29.1,36.2,27.3,6.7,27.7,826.6,46.8,North & Adamawa Savannah,Groundnut
+72.9,42.2,72.0,5.45,24.5,1702.8,88.9,Humid Forest (SW/South/Centre),Cocoa
+89.8,43.6,117.4,6.36,29.0,2391.1,90.5,Humid Forest & Littoral,Plantain
+104.3,78.7,84.0,5.63,17.2,1409.9,83.8,Highlands (NW/West >1400m),Irish Potato
+22.1,45.4,39.4,6.37,31.2,824.5,46.2,North & Adamawa Savannah,Groundnut
+33.1,31.7,51.1,5.48,27.0,1684.8,72.3,Forest & Transition Zones,Cassava
+101.8,49.9,118.6,6.06,24.6,2397.1,90.0,Humid Forest & Littoral,Plantain
+23.8,41.5,32.6,6.88,19.7,1242.9,66.6,Western Highlands (NW/West),Beans
+54.3,28.4,35.3,7.21,27.2,482.4,32.4,Sudano-Sahelian (Far North),Sorghum
+48.2,32.5,53.0,4.97,30.9,1726.1,73.6,Forest & Transition Zones,Cassava
+37.3,24.1,32.9,7.28,35.5,437.0,47.4,Sudano-Sahelian (Far North),Sorghum
+109.5,51.3,60.7,6.72,24.9,1016.7,65.9,West / NW / Peri-Urban,Tomato
+92.4,40.9,129.0,5.97,26.4,1908.8,78.0,Humid Forest & Littoral,Plantain
+88.1,71.5,112.1,5.53,18.9,1185.0,85.6,Highlands (NW/West >1400m),Irish Potato
+34.8,40.9,34.9,6.73,32.7,760.6,46.2,North & Adamawa Savannah,Groundnut
+55.5,36.0,45.0,5.54,25.6,2180.0,87.2,Humid Forest (SW/South/Centre),Cocoa
+25.8,28.9,39.1,5.45,24.4,1403.3,71.4,Forest & Transition Zones,Cassava
+99.8,57.4,76.6,5.52,16.3,1275.3,71.5,Highlands (NW/West >1400m),Irish Potato
+70.9,36.0,57.8,5.21,23.5,2483.1,90.7,Humid Forest (SW/South/Centre),Cocoa
+79.3,35.7,73.2,5.34,28.8,1778.6,91.5,Humid Forest (SW/South/Centre),Cocoa
+95.6,35.6,36.9,5.91,24.9,1306.0,76.1,Western Highlands / Savannah,Maize
+28.6,27.1,57.9,5.06,25.5,1487.4,79.6,Forest & Transition Zones,Cassava
+98.3,76.7,91.4,5.79,15.1,1428.6,85.5,Highlands (NW/West >1400m),Irish Potato
+65.9,41.0,75.4,6.15,16.9,1925.3,82.9,Highlands (NW/West),Arabica Coffee
+108.2,58.0,66.3,6.5,20.5,886.9,55.1,West / NW / Peri-Urban,Tomato
+26.5,40.7,39.5,6.72,33.2,628.8,61.4,North & Adamawa Savannah,Groundnut
+34.9,63.5,37.7,6.25,23.3,1297.3,69.4,Western Highlands (NW/West),Beans
+78.5,43.9,114.2,6.61,29.1,2645.3,82.1,Humid Forest & Littoral,Plantain
+103.8,79.1,81.0,6.15,22.6,817.0,67.5,West / NW / Peri-Urban,Tomato
+34.9,40.4,42.9,6.09,18.1,1086.1,68.5,Western Highlands (NW/West),Beans
+92.6,64.7,113.8,5.49,17.6,1791.7,80.5,Highlands (NW/West >1400m),Irish Potato
+47.0,36.7,60.1,6.22,23.9,2560.8,79.1,Humid Forest (SW/South/Centre),Cocoa
+73.4,42.6,45.7,6.08,25.0,2530.8,89.2,Humid Forest (SW/South/Centre),Cocoa
+97.4,56.1,49.4,5.92,19.3,1089.3,64.8,Western Highlands / Savannah,Maize
+28.4,59.2,33.3,6.25,18.3,1307.2,71.1,Western Highlands (NW/West),Beans
+22.4,57.0,37.1,6.67,22.3,1348.5,72.8,Western Highlands (NW/West),Beans
+26.4,60.9,43.7,6.67,21.2,911.2,62.9,Western Highlands (NW/West),Beans
+26.8,62.6,33.7,6.32,24.6,972.1,65.7,Western Highlands (NW/West),Beans
+55.3,27.5,57.6,6.33,27.1,2502.8,86.6,Humid Forest (SW/South/Centre),Cocoa
+26.3,40.4,49.7,6.21,22.9,1195.5,71.1,Western Highlands (NW/West),Beans
+39.6,32.0,33.5,6.31,30.0,457.3,45.8,Sudano-Sahelian (Far North),Sorghum
+40.7,57.4,33.5,6.65,20.6,852.9,59.3,Western Highlands (NW/West),Beans
+91.1,70.6,77.2,6.71,18.6,744.4,66.6,West / NW / Peri-Urban,Tomato
+33.6,46.3,48.8,6.03,19.9,1279.5,72.7,Western Highlands (NW/West),Beans
+37.8,30.3,29.9,5.96,36.8,587.8,50.2,Sudano-Sahelian (Far North),Sorghum
+51.2,36.1,38.3,6.7,36.7,622.9,33.2,Sudano-Sahelian (Far North),Sorghum
+57.4,27.4,28.3,6.7,29.2,458.4,36.3,Sudano-Sahelian (Far North),Sorghum
+74.2,36.5,74.5,5.97,18.5,1947.3,79.0,Highlands (NW/West),Arabica Coffee
+52.8,41.3,58.8,5.57,27.8,1827.6,78.3,Humid Forest (SW/South/Centre),Cocoa
+90.8,59.3,71.9,6.13,19.3,980.8,57.2,West / NW / Peri-Urban,Tomato
+78.8,62.8,83.3,6.17,19.2,1207.6,56.3,West / NW / Peri-Urban,Tomato
+33.2,23.4,51.2,4.99,25.6,1655.2,79.3,Forest & Transition Zones,Cassava
+34.8,30.9,46.4,5.85,29.8,1301.8,69.3,Forest & Transition Zones,Cassava
+70.1,28.1,53.9,6.36,26.5,2142.2,88.5,Humid Forest (SW/South/Centre),Cocoa
+20.8,44.3,31.9,6.13,27.3,765.6,46.4,North & Adamawa Savannah,Groundnut
+24.5,34.0,44.3,5.99,30.8,958.6,44.0,North & Adamawa Savannah,Groundnut
+24.5,49.3,40.7,6.53,30.2,874.6,54.8,North & Adamawa Savannah,Groundnut
+40.2,44.1,40.9,6.29,22.4,980.6,65.6,Western Highlands (NW/West),Beans
+87.5,75.9,97.9,5.28,19.4,1130.6,81.9,Highlands (NW/West >1400m),Irish Potato
+58.5,36.5,52.6,6.05,23.0,2525.6,85.5,Humid Forest (SW/South/Centre),Cocoa
+77.7,42.6,71.4,5.64,23.9,2433.7,87.8,Humid Forest (SW/South/Centre),Cocoa
+31.6,57.4,45.8,6.77,17.5,1276.9,65.8,Western Highlands (NW/West),Beans
+26.4,45.1,28.5,6.63,33.1,922.1,53.3,North & Adamawa Savannah,Groundnut
+84.9,48.1,97.9,6.54,27.6,2087.6,86.2,Humid Forest & Littoral,Plantain
+25.8,48.7,38.9,5.76,30.5,814.1,47.3,North & Adamawa Savannah,Groundnut
+105.9,82.3,108.1,5.09,15.2,1315.3,82.0,Highlands (NW/West >1400m),Irish Potato
+64.2,37.1,67.8,5.89,18.1,1529.6,84.2,Highlands (NW/West),Arabica Coffee
+28.7,40.7,31.3,6.4,18.9,1397.0,64.4,Western Highlands (NW/West),Beans
+79.7,26.5,84.2,5.84,18.7,1976.1,76.8,Highlands (NW/West),Arabica Coffee
+35.7,25.4,33.5,6.76,35.7,475.3,48.3,Sudano-Sahelian (Far North),Sorghum
+26.0,50.4,46.6,5.9,24.8,887.2,66.9,Western Highlands (NW/West),Beans
+31.4,26.9,21.3,7.39,36.3,427.6,52.4,Sudano-Sahelian (Far North),Sorghum
+59.8,27.6,37.4,7.25,30.8,673.1,45.9,Sudano-Sahelian (Far North),Sorghum
+98.2,35.1,122.1,6.13,28.8,2521.2,81.4,Humid Forest & Littoral,Plantain
+81.6,77.7,93.8,5.78,20.4,1227.0,79.4,Highlands (NW/West >1400m),Irish Potato
+100.3,79.6,86.3,5.36,18.1,1799.2,77.8,Highlands (NW/West >1400m),Irish Potato
+103.4,62.5,64.0,5.82,20.6,1140.7,66.7,West / NW / Peri-Urban,Tomato
+108.3,52.8,63.4,6.54,24.5,1006.0,66.1,West / NW / Peri-Urban,Tomato
+74.8,40.6,38.5,6.42,20.8,1032.1,61.3,Western Highlands / Savannah,Maize
+51.5,36.9,65.3,5.48,23.7,2490.3,81.4,Humid Forest (SW/South/Centre),Cocoa
+109.4,37.5,40.1,6.08,25.9,1049.2,63.4,Western Highlands / Savannah,Maize
+78.4,51.6,65.5,6.42,23.4,849.7,67.6,West / NW / Peri-Urban,Tomato
+103.1,30.7,101.7,6.08,29.7,2641.0,77.6,Humid Forest & Littoral,Plantain
+100.3,81.4,109.6,5.33,19.5,1390.5,84.9,Highlands (NW/West >1400m),Irish Potato
+53.7,24.7,56.5,4.91,28.8,1601.8,69.6,Forest & Transition Zones,Cassava
+73.5,45.5,30.7,5.91,23.0,915.9,63.6,Western Highlands / Savannah,Maize
+77.9,32.3,67.0,5.77,17.2,1887.3,73.0,Highlands (NW/West),Arabica Coffee
+87.9,45.5,37.0,5.95,26.4,1165.9,75.5,Western Highlands / Savannah,Maize
+114.7,69.7,109.9,5.69,17.3,1408.3,72.9,Highlands (NW/West >1400m),Irish Potato
+53.8,28.8,59.9,5.79,27.0,1687.0,83.4,Forest & Transition Zones,Cassava
+29.1,44.5,35.4,6.94,20.9,974.6,60.3,Western Highlands (NW/West),Beans
+70.2,35.0,92.9,6.36,24.2,1716.3,88.6,Humid Forest & Littoral,Plantain
+108.3,77.6,63.1,6.64,19.9,1023.9,65.0,West / NW / Peri-Urban,Tomato
+77.9,27.7,48.5,5.33,26.3,1872.3,86.5,Humid Forest (SW/South/Centre),Cocoa
+42.5,29.8,60.7,5.87,26.7,1104.7,73.6,Forest & Transition Zones,Cassava
+93.1,68.2,63.5,6.5,24.8,1058.0,69.6,West / NW / Peri-Urban,Tomato
+70.8,58.2,52.0,6.76,21.5,934.8,75.8,Western Highlands / Savannah,Maize
+54.6,28.1,63.5,6.05,28.3,1675.4,76.1,Forest & Transition Zones,Cassava
+47.6,34.1,41.0,4.83,25.1,1201.0,78.7,Forest & Transition Zones,Cassava
+64.1,35.7,70.1,5.37,21.6,1607.9,81.2,Highlands (NW/West),Arabica Coffee
+70.2,44.3,61.5,5.55,16.3,1846.4,84.4,Highlands (NW/West),Arabica Coffee
+84.0,45.6,108.1,5.64,27.0,2740.0,76.7,Humid Forest & Littoral,Plantain
+75.2,41.2,53.0,6.14,23.6,2472.2,90.0,Humid Forest (SW/South/Centre),Cocoa
+104.4,62.2,81.3,5.66,17.9,1165.2,85.9,Highlands (NW/West >1400m),Irish Potato
+77.9,35.0,70.4,5.7,17.9,1516.2,85.2,Highlands (NW/West),Arabica Coffee
+73.5,30.0,81.0,5.36,18.0,1904.4,76.4,Highlands (NW/West),Arabica Coffee
+19.7,45.1,44.1,5.96,31.5,555.1,56.4,North & Adamawa Savannah,Groundnut
+56.7,27.5,59.6,5.36,17.9,1996.5,76.8,Highlands (NW/West),Arabica Coffee
+89.8,34.8,126.1,5.69,26.8,1979.4,80.1,Humid Forest & Littoral,Plantain
+85.9,71.2,88.8,5.66,17.8,1418.7,75.1,Highlands (NW/West >1400m),Irish Potato
+54.7,25.0,26.9,6.24,36.4,690.0,32.7,Sudano-Sahelian (Far North),Sorghum
+109.8,67.0,74.0,5.94,23.1,716.9,69.2,West / NW / Peri-Urban,Tomato
+84.6,44.3,35.2,5.97,26.5,1288.8,71.0,Western Highlands / Savannah,Maize
+50.6,32.1,37.6,6.03,25.7,1471.8,77.8,Forest & Transition Zones,Cassava
+22.9,45.9,31.8,6.73,31.8,639.6,53.2,North & Adamawa Savannah,Groundnut
+77.6,58.3,82.2,6.35,20.6,1247.0,65.1,West / NW / Peri-Urban,Tomato
+97.5,59.9,64.3,6.15,23.3,1112.7,71.5,West / NW / Peri-Urban,Tomato
+103.8,56.5,75.8,6.03,20.7,949.4,62.9,West / NW / Peri-Urban,Tomato
+31.6,29.8,44.2,5.61,27.3,1524.7,74.8,Forest & Transition Zones,Cassava
+33.2,64.2,50.4,6.76,18.1,987.5,68.9,Western Highlands (NW/West),Beans
+52.9,29.0,45.7,5.49,25.9,2449.7,79.0,Humid Forest (SW/South/Centre),Cocoa
+81.3,40.6,74.2,5.38,21.8,1802.8,84.7,Highlands (NW/West),Arabica Coffee
+77.6,37.4,40.8,6.19,22.7,1337.4,72.1,Western Highlands / Savannah,Maize
+95.1,54.8,40.6,5.69,22.1,1497.7,69.5,Western Highlands / Savannah,Maize
+47.4,23.6,56.1,5.18,25.8,1196.5,71.1,Forest & Transition Zones,Cassava
+84.3,34.7,110.7,6.25,30.0,2024.8,91.6,Humid Forest & Littoral,Plantain
+28.5,49.6,36.7,6.56,31.5,859.6,42.6,North & Adamawa Savannah,Groundnut
+100.0,75.9,82.0,5.95,18.5,943.2,60.8,West / NW / Peri-Urban,Tomato
+70.1,29.8,56.9,6.01,24.8,1916.2,88.5,Humid Forest (SW/South/Centre),Cocoa
+33.5,47.5,25.2,6.28,26.0,992.3,48.3,North & Adamawa Savannah,Groundnut
+59.2,40.8,55.8,5.75,18.2,2062.6,79.7,Highlands (NW/West),Arabica Coffee
+66.0,47.7,110.3,6.69,25.3,1769.5,89.2,Humid Forest & Littoral,Plantain
+95.4,77.2,72.2,6.53,24.6,1148.3,59.5,West / NW / Peri-Urban,Tomato
+117.0,78.6,100.0,5.79,20.5,1397.6,78.7,Highlands (NW/West >1400m),Irish Potato
+65.6,45.0,63.2,6.18,21.7,1552.5,80.9,Highlands (NW/West),Arabica Coffee
+25.2,30.8,58.1,4.95,27.0,1240.7,83.3,Forest & Transition Zones,Cassava
+38.4,48.3,31.1,6.46,23.5,946.3,71.2,Western Highlands (NW/West),Beans
+48.2,33.5,53.3,5.2,27.6,2237.1,81.7,Humid Forest (SW/South/Centre),Cocoa
+36.7,20.1,20.5,6.28,33.7,617.8,42.8,Sudano-Sahelian (Far North),Sorghum
+28.3,43.1,39.2,6.87,22.9,1342.1,64.6,Western Highlands (NW/West),Beans
+102.8,63.7,80.0,5.83,18.9,1759.9,78.0,Highlands (NW/West >1400m),Irish Potato
+27.1,50.2,38.5,6.52,23.3,1206.0,59.1,Western Highlands (NW/West),Beans
+40.9,49.2,53.7,6.98,20.7,1005.0,64.5,Western Highlands (NW/West),Beans
+47.5,34.2,75.0,6.4,23.4,1813.2,81.7,Humid Forest (SW/South/Centre),Cocoa
+106.3,76.0,78.3,6.26,25.7,733.5,64.1,West / NW / Peri-Urban,Tomato
+70.2,39.8,65.1,5.64,23.4,2264.2,82.6,Humid Forest (SW/South/Centre),Cocoa
+42.8,29.9,39.4,7.31,33.7,714.3,37.6,Sudano-Sahelian (Far North),Sorghum
+37.9,24.3,50.2,5.28,29.9,1757.9,69.7,Forest & Transition Zones,Cassava
+75.9,33.1,63.6,5.39,28.6,2464.6,91.7,Humid Forest (SW/South/Centre),Cocoa
+25.1,45.3,30.6,6.79,31.1,603.5,63.5,North & Adamawa Savannah,Groundnut
+82.0,61.4,84.6,6.3,24.7,1143.4,56.4,West / NW / Peri-Urban,Tomato
+76.4,43.5,74.1,5.99,19.1,1585.0,74.8,Highlands (NW/West),Arabica Coffee
+101.4,36.0,103.4,5.68,29.7,2034.8,83.9,Humid Forest & Littoral,Plantain
+30.0,25.9,38.8,5.67,24.2,1415.2,77.0,Forest & Transition Zones,Cassava
+34.0,32.2,25.4,5.98,26.4,860.7,51.0,North & Adamawa Savannah,Groundnut
+107.9,37.1,42.1,5.7,25.1,1359.5,62.3,Western Highlands / Savannah,Maize
+88.4,41.6,36.2,6.39,21.1,1250.8,76.2,Western Highlands / Savannah,Maize
+47.6,32.5,63.6,5.39,29.2,1536.9,77.7,Forest & Transition Zones,Cassava
+64.6,34.3,63.0,5.45,16.6,1703.1,77.4,Highlands (NW/West),Arabica Coffee
+74.7,32.5,110.4,5.59,28.6,1927.9,79.5,Humid Forest & Littoral,Plantain
+86.0,51.7,77.8,6.11,21.6,731.3,70.8,West / NW / Peri-Urban,Tomato
+16.7,43.4,28.7,5.77,27.9,661.6,47.7,North & Adamawa Savannah,Groundnut
+48.0,35.3,64.0,5.6,27.9,2351.1,87.4,Humid Forest (SW/South/Centre),Cocoa
+78.4,58.6,51.9,6.04,24.2,1137.4,76.5,Western Highlands / Savannah,Maize
+69.6,49.3,91.3,6.76,29.2,2496.6,91.7,Humid Forest & Littoral,Plantain
+36.1,38.3,31.0,7.04,30.8,613.5,38.6,Sudano-Sahelian (Far North),Sorghum
+25.3,36.6,37.3,5.8,33.9,882.7,48.6,North & Adamawa Savannah,Groundnut
+29.1,36.3,32.0,6.72,32.2,673.1,44.7,North & Adamawa Savannah,Groundnut
+36.4,18.5,60.5,5.05,25.5,1738.3,73.4,Forest & Transition Zones,Cassava
+27.5,41.2,40.5,6.75,20.7,911.0,73.4,Western Highlands (NW/West),Beans
+94.4,63.3,69.6,6.55,18.9,936.5,60.4,West / NW / Peri-Urban,Tomato
+36.6,26.0,21.2,7.32,35.8,764.6,45.0,Sudano-Sahelian (Far North),Sorghum
+75.4,44.0,66.2,5.96,19.4,1870.6,77.6,Highlands (NW/West),Arabica Coffee
+88.5,42.8,104.1,5.83,29.1,1919.1,82.2,Humid Forest & Littoral,Plantain
+99.2,40.0,37.8,6.99,24.2,1162.9,69.3,Western Highlands / Savannah,Maize
+64.1,41.7,62.5,5.38,23.8,1908.3,90.6,Humid Forest (SW/South/Centre),Cocoa
+106.7,76.9,75.7,6.61,23.2,876.8,64.0,West / NW / Peri-Urban,Tomato
+96.0,48.6,35.5,6.42,25.5,903.9,74.5,Western Highlands / Savannah,Maize
+83.6,62.6,71.9,6.17,23.8,1127.3,65.8,West / NW / Peri-Urban,Tomato
+108.8,56.5,30.3,6.61,24.5,1222.2,64.8,Western Highlands / Savannah,Maize
+77.7,44.4,119.2,6.63,24.2,1775.3,86.1,Humid Forest & Littoral,Plantain
+81.8,44.8,92.0,6.04,24.6,2238.3,82.5,Humid Forest & Littoral,Plantain
+119.6,64.2,99.8,5.73,19.2,1763.3,73.3,Highlands (NW/West >1400m),Irish Potato
+88.4,74.8,81.3,5.21,14.5,1101.9,77.2,Highlands (NW/West >1400m),Irish Potato
+118.5,80.1,98.0,6.14,21.0,1570.6,74.3,Highlands (NW/West >1400m),Irish Potato
+95.2,40.7,52.6,6.8,19.6,1042.8,72.0,Western Highlands / Savannah,Maize
+34.0,23.1,35.0,6.77,31.2,619.7,41.3,Sudano-Sahelian (Far North),Sorghum
+41.9,53.9,32.6,6.82,23.8,1006.8,71.0,Western Highlands (NW/West),Beans
+102.1,64.6,83.3,5.85,21.2,1029.6,55.1,West / NW / Peri-Urban,Tomato
+58.7,42.1,68.6,6.1,18.7,1561.5,81.5,Highlands (NW/West),Arabica Coffee
+87.1,56.3,64.8,6.06,20.6,704.3,69.2,West / NW / Peri-Urban,Tomato
+89.0,48.7,36.6,6.82,22.4,1027.1,69.7,Western Highlands / Savannah,Maize
+74.5,30.0,58.4,5.94,19.0,1770.9,79.9,Highlands (NW/West),Arabica Coffee
+51.7,31.2,29.6,7.19,30.3,782.8,30.4,Sudano-Sahelian (Far North),Sorghum
+94.8,72.6,86.6,6.25,25.4,1010.5,67.1,West / NW / Peri-Urban,Tomato
+17.3,33.2,34.2,5.91,26.7,881.5,59.4,North & Adamawa Savannah,Groundnut
+61.3,33.8,51.4,5.77,28.4,2396.0,80.4,Humid Forest (SW/South/Centre),Cocoa
+78.1,75.9,89.9,6.42,22.1,954.5,65.5,West / NW / Peri-Urban,Tomato
+40.5,18.9,42.5,5.99,27.2,1741.1,78.7,Forest & Transition Zones,Cassava
+98.9,39.1,114.8,6.33,27.6,1723.5,88.6,Humid Forest & Littoral,Plantain
+108.2,79.3,90.4,5.8,19.7,1786.6,77.9,Highlands (NW/West >1400m),Irish Potato
+27.3,41.1,35.0,5.85,24.5,1133.5,74.8,Western Highlands (NW/West),Beans
+31.0,32.0,34.1,5.88,34.4,560.9,35.6,Sudano-Sahelian (Far North),Sorghum
+70.1,29.1,64.0,5.52,25.9,2505.3,89.8,Humid Forest (SW/South/Centre),Cocoa
+32.7,64.7,43.9,6.27,20.8,1199.6,74.7,Western Highlands (NW/West),Beans
+103.7,46.1,101.5,6.53,24.1,2290.2,83.3,Humid Forest & Littoral,Plantain
+24.3,46.2,40.9,6.33,21.2,937.3,64.3,Western Highlands (NW/West),Beans
+91.3,35.5,110.5,6.39,28.5,1753.9,85.7,Humid Forest & Littoral,Plantain
+103.8,63.7,84.3,5.85,18.9,1417.8,81.0,Highlands (NW/West >1400m),Irish Potato
+82.7,43.9,125.7,5.56,28.8,2022.7,82.0,Humid Forest & Littoral,Plantain
+41.9,21.7,56.0,5.87,25.2,1585.8,80.0,Forest & Transition Zones,Cassava
+51.8,31.6,70.9,6.36,24.7,2241.5,83.6,Humid Forest (SW/South/Centre),Cocoa
+56.0,42.0,66.6,5.56,24.9,2008.4,83.6,Humid Forest (SW/South/Centre),Cocoa
+80.6,71.0,86.0,6.17,17.9,1588.2,72.0,Highlands (NW/West >1400m),Irish Potato
+80.4,31.4,65.4,5.26,19.3,2123.9,83.9,Highlands (NW/West),Arabica Coffee
+28.4,40.6,37.8,5.66,28.7,872.8,44.2,North & Adamawa Savannah,Groundnut
+32.7,30.2,36.2,6.53,32.1,582.7,31.4,Sudano-Sahelian (Far North),Sorghum
+99.8,36.6,91.6,6.67,24.0,2644.2,78.3,Humid Forest & Littoral,Plantain
+68.9,47.7,91.1,6.09,28.0,2517.5,91.1,Humid Forest & Littoral,Plantain
+46.1,33.3,24.4,6.2,34.5,749.3,32.0,Sudano-Sahelian (Far North),Sorghum
+46.2,33.1,27.0,6.09,32.4,611.5,47.5,Sudano-Sahelian (Far North),Sorghum
+79.1,42.2,32.0,5.93,19.8,1066.8,71.4,Western Highlands / Savannah,Maize
+84.2,34.9,69.9,6.12,19.1,2060.8,82.2,Highlands (NW/West),Arabica Coffee
+43.4,34.1,21.6,6.7,27.6,619.1,42.1,Sudano-Sahelian (Far North),Sorghum
+58.1,39.2,22.3,7.4,31.8,497.0,44.5,Sudano-Sahelian (Far North),Sorghum
+76.8,53.2,34.1,6.13,26.9,1284.0,70.0,Western Highlands / Savannah,Maize
+30.5,48.4,42.5,6.48,25.6,612.1,46.6,North & Adamawa Savannah,Groundnut
+18.4,42.6,37.4,6.61,26.3,856.3,42.7,North & Adamawa Savannah,Groundnut
+45.0,33.1,33.7,6.21,35.2,786.6,45.4,Sudano-Sahelian (Far North),Sorghum
+27.1,58.7,41.2,6.44,19.5,1294.7,66.0,Western Highlands (NW/West),Beans
+76.6,39.7,80.8,6.18,16.8,1759.4,79.9,Highlands (NW/West),Arabica Coffee
+30.4,30.1,36.0,6.71,28.7,970.8,61.3,North & Adamawa Savannah,Groundnut
+116.5,68.8,79.7,6.0,17.5,1601.6,78.1,Highlands (NW/West >1400m),Irish Potato
+103.9,50.1,50.2,6.62,23.3,1483.9,66.8,Western Highlands / Savannah,Maize
+28.4,31.9,63.9,4.95,24.2,1349.6,78.8,Forest & Transition Zones,Cassava
+65.8,37.4,57.6,5.9,26.1,2534.7,80.9,Humid Forest (SW/South/Centre),Cocoa
+81.5,70.1,98.6,6.04,20.1,1408.2,78.4,Highlands (NW/West >1400m),Irish Potato
+31.6,21.7,48.1,4.84,26.4,1643.3,74.5,Forest & Transition Zones,Cassava
+57.4,37.0,79.7,5.75,17.9,1556.0,81.3,Highlands (NW/West),Arabica Coffee
+97.9,43.5,33.9,6.94,21.7,955.6,61.7,Western Highlands / Savannah,Maize
+78.6,38.3,53.4,6.4,22.8,1370.8,74.5,Western Highlands / Savannah,Maize
+66.4,44.7,64.6,5.21,27.9,1899.4,87.3,Humid Forest (SW/South/Centre),Cocoa
+76.1,54.1,43.5,6.69,23.2,900.3,65.8,Western Highlands / Savannah,Maize
+28.9,31.2,27.4,5.97,28.6,776.1,61.7,North & Adamawa Savannah,Groundnut
+54.3,40.7,58.7,5.71,28.7,2595.4,85.8,Humid Forest (SW/South/Centre),Cocoa
+31.0,28.2,35.4,7.03,36.8,658.4,40.1,Sudano-Sahelian (Far North),Sorghum
